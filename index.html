@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upkar Pharma | Pharmaceutical Distributor in Chennai, Tamil Nadu</title>
+  <meta name="description" content="Upkar Pharma is a Chennai-based pharmaceutical distributor supplying genuine medicines, speciality drugs, IV fluids and surgical equipment to 50+ hospitals and 100+ retailers across Tamil Nadu. Same-day delivery in Chennai, next-day across TN." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,400&family=Inter:wght@400;450;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: "#F6F4EF", paper2: "#EFECE3",
+            ink: "#0C1B17",
+            forest: "#0E3A30", forestdeep: "#08251E",
+            emerald: "#1F8A6D", emeraldsoft: "#7CBEA9",
+            muted: "#58685F",
+            line: "rgba(14,58,48,0.12)",
+          },
+          fontFamily: {
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+          maxWidth: { container: '1160px' },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body class="font-sans text-ink antialiased">
+
+  <!-- ====================== TOPBAR ====================== -->
+  <div class="bg-forestdeep text-paper/75 text-[0.78rem]">
+    <div class="max-w-container mx-auto px-6 md:px-10 h-9 flex items-center justify-between">
+      <p class="flex items-center gap-2 font-mono tracking-wide"><span class="w-[7px] h-[7px] rounded-full bg-emerald dot-pulse"></span> Pharmaceutical distributor · Chennai &amp; all of Tamil Nadu</p>
+      <div class="hidden md:flex gap-6">
+        <span class="text-paper/55">Mon-Sat · 10am-7pm</span>
+        <a href="tel:+916379019139" class="hover:text-paper transition-colors">+91 63790 19139</a>
+        <a href="#contact" class="hover:text-paper transition-colors">Place an order</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================== HEADER ====================== -->
+  <header class="site-header sticky top-0 z-50" id="header">
+    <div class="max-w-container mx-auto px-6 md:px-10 h-[76px] flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 text-forest" aria-label="Upkar Pharma home">
+        <svg width="38" height="34" viewBox="0 0 44 40" fill="none" aria-hidden="true">
+          <g transform="rotate(-38 26 19)">
+            <rect x="19" y="7" width="14" height="24" rx="7" fill="none" stroke="#0E3A30" stroke-width="1.8"/>
+            <path d="M19.6 19.5 h12.8 v4.5 a6.4 6.4 0 0 1 -6.4 6.4 a6.4 6.4 0 0 1 -6.4 -6.4 Z" fill="#1F8A6D"/>
+            <circle cx="26" cy="12.5" r="1.7" fill="#0E3A30"/>
+            <circle cx="28.8" cy="16" r="1.15" fill="#0E3A30"/>
+          </g>
+          <g stroke="#1F8A6D" stroke-width="2.6" stroke-linecap="round">
+            <line x1="7" y1="14.5" x2="13" y2="14.5"/>
+            <line x1="4" y1="20.5" x2="14" y2="20.5"/>
+            <line x1="8" y1="26.5" x2="12" y2="26.5"/>
+          </g>
+        </svg>
+        <span class="font-serif text-[1.35rem] tracking-tight">Upkar<span class="text-muted">Pharma</span></span>
+      </a>
+
+      <nav class="hidden lg:flex gap-8 text-[0.92rem] font-[450]" aria-label="Primary">
+        <a href="#services" class="navlink hover:text-forest transition-colors">Services</a>
+        <a href="#range" class="navlink hover:text-forest transition-colors">What we supply</a>
+        <a href="#brands" class="navlink hover:text-forest transition-colors">Brands</a>
+        <a href="#coverage" class="navlink hover:text-forest transition-colors">Coverage</a>
+        <a href="#terms" class="navlink hover:text-forest transition-colors">Trade terms</a>
+      </nav>
+
+      <div class="flex items-center gap-3.5">
+        <a href="#contact" class="btn btn-primary hidden sm:inline-flex">
+          Become a partner
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="navtoggle lg:hidden w-[42px] h-[42px] rounded-[10px] border border-line flex flex-col items-center justify-center gap-[5px]" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span class="w-[18px] h-[1.6px] bg-forest block"></span><span class="w-[18px] h-[1.6px] bg-forest block"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobilemenu lg:hidden bg-paper/97 backdrop-blur-md border-b border-line" id="mobileMenu">
+      <div class="px-6 md:px-10 pb-5 flex flex-col">
+        <a href="#services" class="py-3.5 border-b border-line text-forest">Services</a>
+        <a href="#range" class="py-3.5 border-b border-line text-forest">What we supply</a>
+        <a href="#brands" class="py-3.5 border-b border-line text-forest">Brands</a>
+        <a href="#coverage" class="py-3.5 border-b border-line text-forest">Coverage</a>
+        <a href="#terms" class="py-3.5 border-b border-line text-forest">Trade terms</a>
+        <a href="#contact" class="btn btn-primary mt-4">Become a partner</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================== HERO ====================== -->
+    <section class="relative border-b border-line">
+      <div class="max-w-container mx-auto px-6 md:px-10 grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-center pt-14 pb-16 lg:py-24">
+        <div>
+          <p class="kicker text-muted mb-7 reveal"><span class="w-7 h-px bg-emerald inline-block"></span> Pharmaceutical Distribution · Chennai, Tamil Nadu</p>
+          <h1 class="font-serif text-forest text-balance leading-[0.98] tracking-[-0.025em] text-[clamp(2.6rem,6vw,4.8rem)] mb-7 reveal">
+            We build <em class="text-emerald not-italic">trust,</em><br>not medicine.
+          </h1>
+          <p class="text-muted text-[clamp(1.02rem,1.4vw,1.16rem)] max-w-[33rem] mb-9 reveal">
+            Upkar Pharma supplies genuine medicines, speciality drugs, IV fluids
+            and surgical equipment to hospitals, clinics and retail pharmacies.
+            Same-day delivery within Chennai, next-day across the whole of Tamil Nadu.
+          </p>
+          <div class="flex flex-wrap gap-3.5 mb-12 reveal">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Become a partner
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#range" class="btn btn-ghost btn-lg">What we supply</a>
+          </div>
+
+          <dl class="flex gap-6 sm:gap-10 border-t border-line pt-7 reveal">
+            <div><dt class="font-serif text-forest text-[clamp(1.8rem,3vw,2.4rem)] leading-none">10</dt><dd class="text-[0.82rem] text-muted mt-1.5 max-w-[8rem]">years in business</dd></div>
+            <div><dt class="font-serif text-forest text-[clamp(1.8rem,3vw,2.4rem)] leading-none">150+</dt><dd class="text-[0.82rem] text-muted mt-1.5 max-w-[9rem]">hospitals &amp; retail partners</dd></div>
+            <div><dt class="font-serif text-forest text-[clamp(1.8rem,3vw,2.4rem)] leading-none">4,000+</dt><dd class="text-[0.82rem] text-muted mt-1.5 max-w-[8rem]">SKUs in stock</dd></div>
+          </dl>
+        </div>
+
+        <div class="relative reveal">
+          <div class="media-zoom relative rounded-2xl overflow-hidden shadow-[0_32px_64px_-36px_rgba(8,37,30,0.45)] aspect-[4/5]">
+            <img src="assets/img/counter.jpg" alt="Pharmacist checking a medicine pack in front of fully stocked pharmacy shelves" class="w-full h-full object-cover" loading="eager" />
+            <div class="absolute inset-0 bg-gradient-to-t from-forestdeep/45 via-transparent to-transparent"></div>
+            <span class="absolute bottom-5 left-5 inline-flex items-center gap-2 bg-paper/92 backdrop-blur text-forest text-[0.72rem] font-mono px-3 py-1.5 rounded-md">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald"></span> 100% genuine, licensed stock
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== BRANDS STRIP ====================== -->
+    <section class="bg-paper2 border-b border-line py-10" id="brands" aria-label="Brands we distribute">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <p class="text-center font-mono text-[0.72rem] tracking-[0.14em] uppercase text-muted mb-6 reveal">Distributing India's most trusted manufacturers</p>
+        <div class="flex flex-wrap justify-center items-center gap-x-9 gap-y-4 reveal">
+          <span class="brandmark">Cipla</span>
+          <span class="brandmark">Alkem</span>
+          <span class="brandmark">Intas</span>
+          <span class="brandmark">Torrent</span>
+          <span class="brandmark">Elder Laboratories</span>
+          <span class="brandmark">Concept Biosciences</span>
+          <span class="brandmark">Life Infusion</span>
+          <span class="brandmark">Vakul Lifesciences</span>
+          <span class="brandmark">Nubeno Healthcare</span>
+          <span class="brandmark">Chiron Surgimed</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== ABOUT / INTRO ====================== -->
+    <section class="py-20 md:py-28 lg:py-32" id="about">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-20 items-start mb-16">
+          <div>
+            <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">01</b> Who we are</p>
+            <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance reveal">A dependable link between manufacturers and Tamil Nadu's pharmacies.</h2>
+          </div>
+          <div class="reveal">
+            <p class="text-muted text-[1.05rem] mb-5">
+              For ten years, Upkar Pharma has run on a simple promise: a pharmacy
+              should never have to turn a patient away for want of stock. Led by
+              founder <strong class="text-forest font-[500]">Vishal Gandhi</strong> and a hands-on team of 10+, we supply
+              more than 50 multispeciality hospitals and over 100 retailers across
+              Chennai and Tamil Nadu.
+            </p>
+            <p class="text-muted text-[1.05rem] mb-7">
+              We stock over 4,000 products from India's most trusted manufacturers,
+              including Cipla, Alkem, Intas and Torrent, and deliver them with the
+              reliability our partners plan their day around.
+            </p>
+            <a href="#services" class="link-arrow text-forest">See what we do
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-px bg-line border border-line rounded-2xl overflow-hidden">
+          <div class="bg-paper p-6 md:p-8 reveal"><strong class="block font-serif text-forest text-[clamp(1.9rem,3.6vw,2.7rem)] leading-none">10</strong><span class="text-[0.86rem] text-muted mt-2 block">Years in business</span></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><strong class="block font-serif text-forest text-[clamp(1.9rem,3.6vw,2.7rem)] leading-none">50+</strong><span class="text-[0.86rem] text-muted mt-2 block">Multispeciality hospitals</span></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><strong class="block font-serif text-forest text-[clamp(1.9rem,3.6vw,2.7rem)] leading-none">100+</strong><span class="text-[0.86rem] text-muted mt-2 block">Retail pharmacy partners</span></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><strong class="block font-serif text-forest text-[clamp(1.9rem,3.6vw,2.7rem)] leading-none">4,000+</strong><span class="text-[0.86rem] text-muted mt-2 block">SKUs in stock</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SERVICES ====================== -->
+    <section class="py-20 md:py-28 lg:py-32 bg-paper2 border-y border-line" id="services">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <div class="max-w-2xl mb-12">
+          <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">02</b> What we do</p>
+          <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance reveal">Retail, hospital and institutional supply, all catered.</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-5">
+          <article class="lift bg-paper border border-line rounded-2xl overflow-hidden reveal">
+            <div class="media-zoom h-44 overflow-hidden"><img src="assets/img/pharmacist-shelf.jpg" alt="Worker organising stock on pharmacy shelves" class="w-full h-full object-cover"></div>
+            <div class="p-6">
+              <p class="font-mono text-[0.72rem] text-emerald mb-2">/01</p>
+              <h3 class="font-serif text-forest text-[1.25rem] mb-2.5">Retail Pharmacy Supply</h3>
+              <p class="text-[0.92rem] text-muted">Deep, dependable stock for retail chemists: fast-moving brands, speciality lines and OTC, replenished so your shelves are never empty.</p>
+            </div>
+          </article>
+
+          <article class="lift bg-paper border border-line rounded-2xl overflow-hidden reveal">
+            <div class="media-zoom h-44 overflow-hidden"><img src="assets/img/aisle-help.jpg" alt="Pharmacist advising a customer at a dispensary" class="w-full h-full object-cover"></div>
+            <div class="p-6">
+              <p class="font-mono text-[0.72rem] text-emerald mb-2">/02</p>
+              <h3 class="font-serif text-forest text-[1.25rem] mb-2.5">Hospital &amp; Institutional</h3>
+              <p class="text-[0.92rem] text-muted">Scheduled supply for 50+ multispeciality hospitals, nursing homes and clinics, with order consolidation and priority fulfilment.</p>
+            </div>
+          </article>
+
+          <article class="lift bg-paper border border-line rounded-2xl overflow-hidden reveal">
+            <div class="media-zoom h-44 overflow-hidden"><img src="assets/img/warehouse.jpg" alt="Organised pharmaceutical storage racks" class="w-full h-full object-cover"></div>
+            <div class="p-6">
+              <p class="font-mono text-[0.72rem] text-emerald mb-2">/03</p>
+              <h3 class="font-serif text-forest text-[1.25rem] mb-2.5">Surgical &amp; Consumables</h3>
+              <p class="text-[0.92rem] text-muted">IV fluids, disposable syringes and the whole range of surgical equipment, sourced from authorised manufacturers and supplied at scale.</p>
+            </div>
+          </article>
+
+          <article class="lift bg-paper border border-line rounded-2xl overflow-hidden reveal">
+            <div class="media-zoom h-44 overflow-hidden"><img src="assets/img/worker-shelf.jpg" alt="Order being picked and packed for dispatch" class="w-full h-full object-cover"></div>
+            <div class="p-6">
+              <p class="font-mono text-[0.72rem] text-emerald mb-2">/04</p>
+              <h3 class="font-serif text-forest text-[1.25rem] mb-2.5">Same-Day Delivery</h3>
+              <p class="text-[0.92rem] text-muted">Order in the morning, stocked by evening. Same-day across Chennai, next-day (+1) everywhere else in Tamil Nadu.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== WAREHOUSE SHOWCASE ====================== -->
+    <section class="relative" id="warehouse">
+      <div class="relative h-[clamp(420px,58vh,620px)] overflow-hidden">
+        <img src="assets/img/warehouse-ship.jpg" alt="Interior of a well-organised pharmaceutical distribution warehouse" class="w-full h-full object-cover" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-r from-forestdeep/92 via-forestdeep/70 to-forestdeep/25"></div>
+        <div class="absolute inset-0 flex items-center">
+          <div class="max-w-container mx-auto px-6 md:px-10 w-full">
+            <div class="max-w-xl text-paper">
+              <p class="kicker text-emeraldsoft mb-5 reveal"><b>03</b> Our warehouse</p>
+              <h2 class="font-serif text-paper text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance mb-5 reveal">Stocked deep, so you never run dry.</h2>
+              <p class="text-paper/80 text-[1.04rem] mb-9 max-w-lg reveal">Clear batch and expiry segregation across 4,000+ SKUs keeps the medicine your patient needs already on the shelf, picked, packed and dispatched by a team that knows every rack.</p>
+              <div class="grid grid-cols-3 gap-6 max-w-lg reveal">
+                <div><p class="font-serif text-[clamp(1.5rem,3vw,2.3rem)] leading-none">4,000+</p><p class="text-[0.8rem] text-paper/65 mt-2">SKUs in stock</p></div>
+                <div><p class="font-serif text-[clamp(1.5rem,3vw,2.3rem)] leading-none">10+</p><p class="text-[0.8rem] text-paper/65 mt-2">Trained team members</p></div>
+                <div><p class="font-serif text-[clamp(1.5rem,3vw,2.3rem)] leading-none">Daily</p><p class="text-[0.8rem] text-paper/65 mt-2">Dispatch routes</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== PRODUCT RANGE ====================== -->
+    <section class="py-20 md:py-28 lg:py-32 bg-forest text-paper" id="range">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <div class="grid lg:grid-cols-[1.2fr_1fr] gap-8 lg:items-end mb-12">
+          <div>
+            <p class="kicker text-paper/60 mb-5 reveal"><b class="text-emeraldsoft">04</b> What we supply</p>
+            <h2 class="font-serif text-paper text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance reveal">From everyday medicine to the operating theatre.</h2>
+          </div>
+          <p class="text-paper/72 text-[1.04rem] reveal">One supplier for the entire counter, the ward and the theatre. Fewer vendors, simpler ordering, cleaner books.</p>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-px bg-paper/12 border border-paper/12 rounded-2xl overflow-hidden">
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/01</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">Medicines</h3><p class="text-[0.85rem] text-paper/65">The full breadth of branded and generic formulations for daily dispensing.</p></div>
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/02</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">Speciality Drugs</h3><p class="text-[0.85rem] text-paper/65">Higher-value speciality lines for hospitals and multispeciality practices.</p></div>
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/03</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">IV Fluids</h3><p class="text-[0.85rem] text-paper/65">Infusions and parenterals, supplied in hospital volumes on schedule.</p></div>
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/04</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">Derma Range</h3><p class="text-[0.85rem] text-paper/65">Dermatology products across prescription and counter-sale categories.</p></div>
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/05</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">Disposable Syringes</h3><p class="text-[0.85rem] text-paper/65">Single-use syringes and injection consumables, always in stock.</p></div>
+          <div class="bg-forest hover:bg-forestdeep transition-colors p-6 md:p-7 min-h-[170px] flex flex-col reveal"><span class="font-mono text-[0.76rem] text-emeraldsoft mb-auto">/06</span><h3 class="font-serif text-paper text-[1.2rem] mt-6 mb-1.5">Surgical Equipment</h3><p class="text-[0.85rem] text-paper/65">The whole range of surgical equipment and consumables for institutions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== QUALITY ====================== -->
+    <section class="py-20 md:py-28 lg:py-32" id="quality">
+      <div class="max-w-container mx-auto px-6 md:px-10 grid lg:grid-cols-[0.92fr_1.08fr] gap-10 lg:gap-16 items-center">
+        <div class="media-zoom rounded-2xl overflow-hidden shadow-[0_32px_64px_-40px_rgba(8,37,30,0.4)] aspect-[5/6] reveal">
+          <img src="assets/img/capsules.jpg" alt="Close-up of genuine medicine capsules" class="w-full h-full object-cover" loading="lazy">
+        </div>
+        <div>
+          <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">05</b> Genuine &amp; safe</p>
+          <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance mb-5 reveal">Genuine medicine, handled the right way.</h2>
+          <p class="text-muted text-[1.05rem] mb-8 max-w-[34rem] reveal">In distribution, trust is the whole business. We buy only from authorised sources, store everything to specification, and track every batch and expiry, so what reaches your pharmacy is exactly what should.</p>
+
+          <ul class="flex flex-col gap-4">
+            <li class="flex items-start gap-3.5 reveal"><svg viewBox="0 0 20 20" class="w-[22px] h-[22px] flex-none text-emerald mt-px" aria-hidden="true"><path d="M4 10.5l3.5 3.5L16 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="text-[0.98rem]">Sourced only from authorised manufacturers and C&amp;F agents</span></li>
+            <li class="flex items-start gap-3.5 reveal"><svg viewBox="0 0 20 20" class="w-[22px] h-[22px] flex-none text-emerald mt-px" aria-hidden="true"><path d="M4 10.5l3.5 3.5L16 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="text-[0.98rem]">Batch and expiry tracked on every line, with near-expiry alerts</span></li>
+            <li class="flex items-start gap-3.5 reveal"><svg viewBox="0 0 20 20" class="w-[22px] h-[22px] flex-none text-emerald mt-px" aria-hidden="true"><path d="M4 10.5l3.5 3.5L16 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="text-[0.98rem]">Licensed handling under the Drugs &amp; Cosmetics Act</span></li>
+            <li class="flex items-start gap-3.5 reveal"><svg viewBox="0 0 20 20" class="w-[22px] h-[22px] flex-none text-emerald mt-px" aria-hidden="true"><path d="M4 10.5l3.5 3.5L16 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="text-[0.98rem]">A 10+ member team that knows every product on the rack</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== COVERAGE ====================== -->
+    <section class="py-20 md:py-28 lg:py-32 bg-paper2 border-y border-line" id="coverage">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <div class="grid lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-16 items-start">
+          <div>
+            <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">06</b> Where we deliver</p>
+            <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance mb-5 reveal">Across Chennai, and the whole of Tamil Nadu.</h2>
+            <p class="text-muted text-[1.05rem] mb-9 max-w-[32rem] reveal">Same-day delivery within Chennai on scheduled routes, and dependable next-day (+1) supply to every corner of the state.</p>
+
+            <dl class="grid grid-cols-2 gap-6 max-w-md">
+              <div class="reveal"><dt class="font-serif text-forest text-[clamp(1.5rem,2.8vw,2.2rem)]">Same-day</dt><dd class="text-[0.84rem] text-muted mt-1">Within Chennai</dd></div>
+              <div class="reveal"><dt class="font-serif text-forest text-[clamp(1.5rem,2.8vw,2.2rem)]">Next-day</dt><dd class="text-[0.84rem] text-muted mt-1">Rest of Tamil Nadu (+1)</dd></div>
+              <div class="reveal"><dt class="font-serif text-forest text-[clamp(1.5rem,2.8vw,2.2rem)]">6 days</dt><dd class="text-[0.84rem] text-muted mt-1">Mon-Sat, 10am-7pm</dd></div>
+              <div class="reveal"><dt class="font-serif text-forest text-[clamp(1.5rem,2.8vw,2.2rem)]">150+</dt><dd class="text-[0.84rem] text-muted mt-1">Delivery points served</dd></div>
+            </dl>
+          </div>
+
+          <div class="reveal">
+            <div class="bg-paper border border-line rounded-2xl p-6 md:p-8">
+              <p class="flex items-center gap-2 font-mono text-[0.72rem] tracking-wider uppercase text-emerald mb-4"><span class="w-1.5 h-1.5 rounded-full bg-emerald"></span> Chennai · same-day</p>
+              <div class="flex flex-wrap gap-2 mb-8">
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">T. Nagar</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Anna Nagar</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Adyar</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Velachery</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Tambaram</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Porur</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Guindy</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Mylapore</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Ambattur</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Egmore</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">Sholinganallur</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-forest">and all of Chennai</span>
+              </div>
+              <p class="flex items-center gap-2 font-mono text-[0.72rem] tracking-wider uppercase text-muted mb-4"><span class="w-1.5 h-1.5 rounded-full bg-emeraldsoft"></span> Tamil Nadu · next-day (+1)</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Chengalpattu</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Kanchipuram</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Vellore</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Coimbatore</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Madurai</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Trichy</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Salem</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Erode</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">Tirunelveli</span>
+                <span class="px-3 py-1.5 rounded-md bg-paper2 border border-line text-[0.84rem] text-muted">every district of TN</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== TRADE TERMS ====================== -->
+    <section class="py-20 md:py-28 lg:py-32" id="terms">
+      <div class="max-w-container mx-auto px-6 md:px-10">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-start mb-12">
+          <div>
+            <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">07</b> Trade terms</p>
+            <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance reveal">Clear terms, from day one.</h2>
+          </div>
+          <p class="text-muted text-[1.05rem] reveal lg:pt-12">No surprises in supply, and none in settlement either. Our commercial terms are simple, uniform and stated up front.</p>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-line border border-line rounded-2xl overflow-hidden mb-6">
+          <div class="bg-paper p-6 md:p-8 reveal"><p class="font-mono text-[0.7rem] tracking-wider uppercase text-muted mb-3">Minimum order</p><p class="font-serif text-forest text-[clamp(1.4rem,2.4vw,2rem)] leading-none">₹5,000</p><p class="text-[0.84rem] text-muted mt-2">per order value</p></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><p class="font-mono text-[0.7rem] tracking-wider uppercase text-muted mb-3">Credit period</p><p class="font-serif text-forest text-[clamp(1.4rem,2.4vw,2rem)] leading-none">60 days</p><p class="text-[0.84rem] text-muted mt-2">for approved partners</p></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><p class="font-mono text-[0.7rem] tracking-wider uppercase text-muted mb-3">Credit limit</p><p class="font-serif text-forest text-[clamp(1.4rem,2.4vw,2rem)] leading-none">₹20,000</p><p class="text-[0.84rem] text-muted mt-2">maximum per party</p></div>
+          <div class="bg-paper p-6 md:p-8 reveal"><p class="font-mono text-[0.7rem] tracking-wider uppercase text-muted mb-3">Payments</p><p class="font-serif text-forest text-[clamp(1.4rem,2.4vw,2rem)] leading-none">UPI · RTGS · Cheque</p><p class="text-[0.84rem] text-muted mt-2">no cash accepted</p></div>
+        </div>
+
+        <p class="text-[0.82rem] text-muted font-mono reveal">* Dues unpaid beyond the stipulated credit period attract interest at 24% p.a. Standard terms and conditions apply to all accounts.</p>
+      </div>
+    </section>
+
+    <!-- ====================== OWNER / WHY ====================== -->
+    <section class="py-20 md:py-28 lg:py-32 bg-paper2 border-y border-line">
+      <div class="max-w-container mx-auto px-6 md:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-16 items-center">
+        <div class="reveal">
+          <div class="relative rounded-2xl overflow-hidden aspect-[4/5] max-w-sm shadow-[0_32px_64px_-40px_rgba(8,37,30,0.45)]">
+            <img src="assets/img/onwer_img.jpeg" alt="Vishal Gandhi, founder of Upkar Pharma" class="w-full h-full object-cover object-top">
+            <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-forestdeep/90 via-forestdeep/40 to-transparent p-5 pt-16">
+              <p class="font-serif text-paper text-[1.25rem] leading-tight">Vishal Gandhi</p>
+              <p class="text-paper/75 text-[0.82rem] mt-0.5">Founder, Upkar Pharma</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="kicker text-muted mb-5 reveal"><b class="text-emerald">08</b> Why Upkar</p>
+          <h2 class="font-serif text-forest text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance mb-6 reveal">Partners stay with us because nothing surprises them.</h2>
+          <p class="text-muted text-[1.05rem] mb-10 max-w-[32rem] reveal">"For a pharmacy, a missed delivery is a lost sale and a let-down patient. We built Upkar so that never happens." <span class="text-forest font-[500]">Vishal Gandhi</span></p>
+          <div class="grid sm:grid-cols-2 gap-x-8 gap-y-7">
+            <div class="reveal"><strong class="block font-serif text-forest text-[1.18rem] mb-2">Genuine products only</strong><p class="text-[0.92rem] text-muted">Sourced from authorised channels with full batch traceability and zero tolerance for spurious stock.</p></div>
+            <div class="reveal"><strong class="block font-serif text-forest text-[1.18rem] mb-2">On-time, every time</strong><p class="text-[0.92rem] text-muted">Same-day Chennai and next-day TN delivery you can plan your counter around.</p></div>
+            <div class="reveal"><strong class="block font-serif text-forest text-[1.18rem] mb-2">One supplier, full range</strong><p class="text-[0.92rem] text-muted">4,000+ SKUs from medicines to surgicals. Fewer vendors, simpler ordering.</p></div>
+            <div class="reveal"><strong class="block font-serif text-forest text-[1.18rem] mb-2">Fair, stated terms</strong><p class="text-[0.92rem] text-muted">Transparent pricing, uniform credit terms and digital-only payments. Clean books on both sides.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CTA ====================== -->
+    <section class="bg-forestdeep text-paper" id="contact">
+      <div class="max-w-container mx-auto px-6 md:px-10 grid lg:grid-cols-2 gap-10 lg:gap-20 items-center py-20 md:py-28">
+        <div class="reveal">
+          <p class="kicker text-paper/65 mb-6"><span class="w-7 h-px bg-emeraldsoft inline-block"></span> Let's stock your shelves</p>
+          <h2 class="font-serif text-paper text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.06] text-balance mb-5">Become a stocking partner.</h2>
+          <p class="text-paper/75 text-[1.05rem] max-w-[30rem]">Tell us about your pharmacy, clinic or hospital and we'll set you up with an account, a price list and a delivery schedule, usually within a day.</p>
+          <div class="mt-9 flex flex-col gap-3 font-mono text-[0.85rem] text-paper/70">
+            <a href="tel:+916379019139" class="hover:text-paper transition-colors">+91 63790 19139</a>
+            <a href="tel:+919840895791" class="hover:text-paper transition-colors">+91 98408 95791</a>
+            <a href="tel:+919176202652" class="hover:text-paper transition-colors">+91 91762 02652</a>
+            <a href="mailto:upkarpharmadistributors@gmail.com" class="hover:text-paper transition-colors break-all">upkarpharmadistributors@gmail.com</a>
+            <span class="text-paper/55">Mon-Sat · 10am-7pm</span>
+            <a href="https://maps.app.goo.gl/77vmcuZ9vnApNPg28" target="_blank" rel="noopener" class="link-arrow text-emeraldsoft !border-emeraldsoft/40">Get directions on Google Maps
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="flex flex-col gap-4 reveal" onsubmit="return false">
+          <label class="flex flex-col gap-1.5 font-mono text-[0.74rem] uppercase tracking-wider text-paper/65">Pharmacy / business name
+            <input type="text" name="business" placeholder="e.g. Sri Medical, T. Nagar" class="font-sans text-base text-paper bg-paper/[0.06] border border-paper/20 rounded-xl px-4 py-3 placeholder:text-paper/40 focus:outline-none focus:border-emerald focus:bg-paper/10 transition-colors normal-case tracking-normal" />
+          </label>
+          <label class="flex flex-col gap-1.5 font-mono text-[0.74rem] uppercase tracking-wider text-paper/65">Phone number
+            <input type="tel" name="phone" placeholder="+91 90000 00000" autocomplete="tel" class="font-sans text-base text-paper bg-paper/[0.06] border border-paper/20 rounded-xl px-4 py-3 placeholder:text-paper/40 focus:outline-none focus:border-emerald focus:bg-paper/10 transition-colors normal-case tracking-normal" />
+          </label>
+          <label class="flex flex-col gap-1.5 font-mono text-[0.74rem] uppercase tracking-wider text-paper/65">What do you need?
+            <textarea name="message" rows="3" placeholder="Area, type of business, and the kind of products you stock" class="font-sans text-base text-paper bg-paper/[0.06] border border-paper/20 rounded-xl px-4 py-3 placeholder:text-paper/40 focus:outline-none focus:border-emerald focus:bg-paper/10 transition-colors resize-y normal-case tracking-normal"></textarea>
+          </label>
+          <button type="submit" class="btn btn-accent btn-lg w-full mt-1">
+            Request an account
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="text-[0.78rem] text-paper/50 text-center">We'll only use your details to set up your supply account.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="bg-ink text-paper/70 pt-16 pb-8">
+    <div class="max-w-container mx-auto px-6 md:px-10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr] gap-10 pb-12 border-b border-paper/12">
+        <div>
+          <div class="flex items-center gap-4 mb-5">
+            <img src="assets/img/upkem_logo.jpeg" alt="Upkem Labs registered logo" class="w-20 h-20 rounded-xl object-cover bg-white p-1">
+            <div>
+              <p class="font-serif text-paper text-[1.3rem] leading-tight">Upkar<span class="text-paper/55">Pharma</span></p>
+              <p class="font-serif italic text-paper/70 text-[0.92rem] mt-1">"We build trust, not medicine."</p>
+            </div>
+          </div>
+          <p class="text-[0.95rem] text-paper/62 max-w-sm mb-4">Chennai-based pharmaceutical distributor. Genuine medicines, speciality drugs, IV fluids and surgicals, delivered across Tamil Nadu.</p>
+          <p class="font-mono text-[0.78rem] text-paper/45">GST registered · Licensed under the Drugs &amp; Cosmetics Act · Registered mark of Upkem Labs</p>
+        </div>
+        <div>
+          <h4 class="font-mono text-[0.74rem] tracking-wider uppercase text-emeraldsoft mb-4">Company</h4>
+          <a href="#about" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">About us</a>
+          <a href="#services" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Services</a>
+          <a href="#brands" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Brands we carry</a>
+          <a href="#coverage" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Coverage</a>
+        </div>
+        <div>
+          <h4 class="font-mono text-[0.74rem] tracking-wider uppercase text-emeraldsoft mb-4">For partners</h4>
+          <a href="#contact" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Become a partner</a>
+          <a href="#range" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">What we supply</a>
+          <a href="#terms" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Trade terms</a>
+          <a href="https://wa.me/916379019139" target="_blank" rel="noopener" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Order on WhatsApp</a>
+        </div>
+        <div>
+          <h4 class="font-mono text-[0.74rem] tracking-wider uppercase text-emeraldsoft mb-4">Contact</h4>
+          <a href="tel:+916379019139" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">+91 63790 19139</a>
+          <a href="mailto:upkarpharmadistributors@gmail.com" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors break-all">upkarpharmadistributors@gmail.com</a>
+          <a href="https://maps.app.goo.gl/77vmcuZ9vnApNPg28" target="_blank" rel="noopener" class="block py-1.5 text-[0.92rem] text-paper/70 hover:text-paper transition-colors">Chennai, Tamil Nadu · Directions</a>
+          <span class="block py-1.5 text-[0.92rem] text-paper/55">Mon-Sat · 10am-7pm</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-7 text-[0.82rem] text-paper/45">
+        <p>© 2026 Upkar Pharma · Founder: Vishal Gandhi. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#terms" class="hover:text-paper transition-colors">Trade terms</a>
+          <a href="#quality" class="hover:text-paper transition-colors">Genuine supply</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/916379019139?text=Hi%20Upkar%20Pharma%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="wa-fab" aria-label="Order on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.66 15L2 22l5.16-1.31A10 10 0 1 0 12 2Zm0 18.13c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.06.78.8-2.98-.2-.31a8.13 8.13 0 1 1 7.01 3.85Zm4.46-6.09c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.5.11-.11.25-.28.37-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.59 4.11 3.63.57.25 1.02.4 1.37.51.58.18 1.1.16 1.51.1.46-.07 1.44-.59 1.64-1.16.2-.57.2-1.05.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
